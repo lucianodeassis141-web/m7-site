@@ -1,0 +1,5 @@
+Contact: mailto:m7embalagens@gmail.com
+Contact: https://wa.me/5537999134023
+Expires: 2027-10-28T00:00:00Z
+Preferred-Languages: pt, en
+Canonical: https://distribuidoram7.com.br/.well-known/security.txt
