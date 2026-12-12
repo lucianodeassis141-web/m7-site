@@ -1,6 +1,6 @@
 # M7 Distribuidora
 
-> Distribuidora de embalagens, descartáveis, produtos de limpeza e alimentos em Arcos, Minas Gerais. Vende no atacado e no varejo. O catálogo online tem 1.587 produtos, e o pedido é enviado pelo WhatsApp.
+> Distribuidora de embalagens, descartáveis, produtos de limpeza e alimentos em Arcos, Minas Gerais. Vende no atacado e no varejo. O catálogo online tem 1.576 produtos, e o pedido é enviado pelo WhatsApp.
 
 - Razão social: Distribuidora M7 Embalagens Ltda (CNPJ 30.223.303/0001-34)
 - Também conhecida como: M7 Embalagens
@@ -29,7 +29,7 @@ Os preços do catálogo podem mudar sem aviso. O valor final é confirmado no at
 ## Categorias
 
 - [Embalagens para alimentos](https://distribuidoram7.com.br/catalogo/categoria/embalagens-para-alimentos/): Potes, marmitas, bandejas, tampas e caixas para delivery (313 produtos)
-- [Sacos, sacolas e filmes](https://distribuidoram7.com.br/catalogo/categoria/sacos-sacolas-e-filmes/): Sacos, sacolas, bobinas, filmes e envelopes de segurança (255 produtos)
+- [Sacos, sacolas e filmes](https://distribuidoram7.com.br/catalogo/categoria/sacos-sacolas-e-filmes/): Sacos, sacolas, bobinas, filmes e envelopes de segurança (244 produtos)
 - [Bomboniere](https://distribuidoram7.com.br/catalogo/categoria/bomboniere/): Chocolates, balas, pirulitos, gomas e amendoins (201 produtos)
 - [Descartáveis de mesa](https://distribuidoram7.com.br/catalogo/categoria/descartaveis-de-mesa/): Copos, pratos, talheres, canudos e guardanapos (138 produtos)
 - [Produtos de limpeza](https://distribuidoram7.com.br/catalogo/categoria/produtos-de-limpeza/): Desinfetantes, detergentes, alvejantes, álcool e químicos (122 produtos)
