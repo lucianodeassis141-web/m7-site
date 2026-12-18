@@ -48,7 +48,6 @@ body{font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;color:va
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
 svg{display:block}
-.galeria{display:none}
 .pagina{max-width:480px;margin:0 auto;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
 
 /* o momento da página: a foto abre e o logo assenta */
@@ -139,19 +138,18 @@ svg{display:block}
 @media (max-width:350px){.dupla{grid-template-columns:1fr}}
 /* computador: a foto grande à esquerda, parada; os links à direita */
 @media (min-width:1000px){
+  /* computador: foto e horário à esquerda, marca e links à direita */
   .pagina{max-width:1240px;padding:40px 40px 48px;display:grid;grid-template-columns:minmax(0,1fr) 420px;column-gap:56px;align-items:start}
-  .pagina>*{grid-column:2}
-  .pagina>.lado{grid-column:1;grid-row:1 / span 6;display:grid;gap:14px}
+  .lado{grid-column:1;grid-row:1}
+  .direita{grid-column:2;grid-row:1 / span 2}
+  .loja{grid-column:1;grid-row:2}
+  .rodape{grid-column:1 / -1;grid-row:3}
   .capa,[data-tema="claro"] .capa{margin:0;aspect-ratio:1400/933;height:auto;border-radius:28px}
-  .galeria{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .galeria figure{position:relative;margin:0;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--linha)}
-  .galeria img{width:100%;height:100%;object-fit:cover;display:block}
-  .galeria figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:99px;background:rgba(10,10,10,.72);color:#fff;font-size:.82rem;font-weight:500}
   .capa::after,[data-tema="claro"] .capa::after{background:linear-gradient(180deg,transparent 70%,rgba(0,0,0,.18))}
-  .marca,[data-tema="claro"] .marca,[data-tema="escuro"] .marca{margin-top:0;padding:24px 0 0}
-  [data-tema="escuro"] .seg{margin-top:14px}
+  .marca,[data-tema="claro"] .marca{margin-top:0;padding:24px 0 0}
   .acoes{padding:28px 0 0}
-  .loja{margin:34px 0 0}
+  .loja{margin:14px 0 0;padding:22px 26px 12px;border-radius:24px;background:var(--sup);border:1.5px solid var(--linha);box-shadow:var(--sombra)}
+  .rodape{margin-top:32px}
 }
 </style>
 </head>
@@ -161,12 +159,9 @@ svg{display:block}
     <div class="capa">
       <img src="/quem-somos/fotos/reinauguracao-equipe.webp" width="1400" height="933" alt="Equipe da M7 na frente da loja nova, na Avenida Sanitária, 1195" fetchpriority="high">
     </div>
-    <div class="galeria" aria-hidden="true">
-      <figure><img src="/quem-somos/fotos/marcio-stela-podcast.webp" width="800" height="1000" alt="" loading="lazy"><figcaption>No podcast Os Zarco</figcaption></figure>
-      <figure><img src="/quem-somos/fotos/marcio-stela-destak.webp" width="1244" height="1182" alt="" loading="lazy"><figcaption>Prêmio Destak Digital</figcaption></figure>
-    </div>
   </div>
 
+  <div class="direita">
   <header class="marca">
     <h1><img src="/catalogo/assets/logo-topo.webp" alt="M7 Distribuidora · Atacado e varejo" width="480" height="127"></h1>
     <p class="seg"><span>Embalagens ·</span> <span>Descartáveis ·</span> <span>Limpeza ·</span> <span>Bomboniere ·</span> <span>Festa ·</span> <span>Açaí ·</span> <span>Frios</span></p>
@@ -215,6 +210,7 @@ svg{display:block}
       </a></li>
     </ul>
   </nav>
+  </div>
 
   <section class="loja" aria-labelledby="t-loja">
     <h2 id="t-loja">Horário da loja</h2>
