@@ -128,8 +128,8 @@ a{color:inherit;text-decoration:none}
     <h2 id="t-loja">Horário da loja</h2>
     <p>Avenida Sanitária, 1195, Centro · Arcos/MG</p>
     <ul id="horario">
-      <li data-dias="1,2,3,4,5"><span>Segunda a sexta</span><span>8h às 18h</span></li>
-      <li data-dias="6"><span>Sábado</span><span>8h às 13h</span></li>
+      <li data-dias="1,2,3,4,5"><span>Segunda a sexta</span><span>8h às 18h40</span></li>
+      <li data-dias="6"><span>Sábado</span><span>8h às 14h</span></li>
       <li data-dias="0"><span>Domingo</span><span>fechado</span></li>
     </ul>
   </section>
@@ -139,8 +139,9 @@ a{color:inherit;text-decoration:none}
 
 <script>
 (function(){
-  // horario de Arcos/MG: seg-sex 8-18, sab 8-13
-  var H = {1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,13]};
+  // horario de Arcos/MG (18/12/2026): seg-sex 8h-18h40, sab 8h-14h
+  var F = 18 + 40/60, H = {1:[8,F],2:[8,F],3:[8,F],4:[8,F],5:[8,F],6:[8,14]};
+  function hora(x){ var h = Math.floor(x), m = Math.round((x - h) * 60); return h + 'h' + (m ? (m < 10 ? '0' : '') + m : ''); }
   var NOMES = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
   var agora;
   try{
@@ -152,12 +153,12 @@ a{color:inherit;text-decoration:none}
   var el = document.getElementById('status'), hj = H[agora.dia];
   if(hj && agora.h >= hj[0] && agora.h < hj[1]){
     el.className = 'status aberto';
-    el.innerHTML = '<i></i>Aberto agora · fecha às ' + hj[1] + 'h';
+    el.innerHTML = '<i></i>Aberto agora · fecha às ' + hora(hj[1]);
   } else {
     var dia = agora.dia, prox = null, txt;
     if(hj && agora.h < hj[0]) prox = {dia:dia, hoje:true};
     else for(var k = 1; k <= 7; k++){ var dd = (dia + k) % 7; if(H[dd]){ prox = {dia:dd, amanha:k === 1}; break; } }
-    txt = prox.hoje ? 'hoje às ' + H[prox.dia][0] + 'h' : (prox.amanha ? 'amanhã às ' : NOMES[prox.dia] + ' às ') + (prox.hoje ? '' : H[prox.dia][0] + 'h');
+    txt = prox.hoje ? 'hoje às ' + hora(H[prox.dia][0]) : (prox.amanha ? 'amanhã às ' : NOMES[prox.dia] + ' às ') + (prox.hoje ? '' : hora(H[prox.dia][0]));
     el.className = 'status';
     el.innerHTML = '<i></i>Fechado agora · abre ' + txt;
   }
